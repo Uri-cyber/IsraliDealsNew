@@ -1,0 +1,66 @@
+# Competitor Analysis Dashboard Configuration
+
+# Your Store Information
+store:
+  name: "Geekpsters"
+  url: "https://geekpsters.com"
+  niche: "geek-themed apparel for programmers and gamers"
+
+# Competitor URLs to Monitor
+competitors:
+  - name: "TeeFury"
+    url: "https://www.teefury.com"
+    focus: "Daily limited edition geek tees"
+
+  - name: "ThinkGeek (GameStop)"
+    url: "https://www.gamestop.com/clothing"
+    focus: "Gaming and pop culture apparel"
+
+  - name: "Redbubble Programming"
+    url: "https://www.redbubble.com/shop/programming+clothing"
+    focus: "User-generated programming designs"
+
+  - name: "Dev.to Shop"
+    url: "https://shop.dev.to"
+    focus: "Developer community apparel"
+
+  - name: "GitHub Shop"
+    url: "https://github.myshopify.com"
+    focus: "Official developer merchandise"
+
+# Scraping Settings
+scraping:
+  max_products_per_site: 50
+  timeout_seconds: 30
+  delay_between_requests: 2
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+# AI Analysis Settings
+ai_analysis:
+  model: "claude-3-5-sonnet-20241022"
+  max_tokens: 4000
+  temperature: 0.7
+  focus_areas:
+    - "Programming language themes (Python, JavaScript, Rust, Go, etc.)"
+    - "Framework and library references (React, Django, Docker, etc.)"
+    - "Gaming culture (retro gaming, esports, game references)"
+    - "Developer humor and inside jokes"
+    - "Open source culture"
+
+# Data Storage
+data:
+  competitors_dir: "data/competitors"
+  analysis_dir: "data/analysis"
+  reports_dir: "data/reports"
+  retention_days: 90
+
+# Report Generation
+reports:
+  schedule: "weekly"
+  top_opportunities: 5
+  include_sections:
+    - "Market Gaps"
+    - "Pricing Insights"
+    - "Product Trends"
+    - "Marketing Strategies"
+    - "Actionable Recommendations"
